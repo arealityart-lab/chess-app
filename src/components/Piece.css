@@ -1,0 +1,19 @@
+.piece {
+  font-size: 44px;
+  line-height: 1;
+  user-select: none;
+  position: relative;
+  z-index: 1;
+  cursor: pointer;
+  filter: drop-shadow(1px 1px 1px rgba(0,0,0,0.4));
+}
+
+.piece.white {
+  color: #fff;
+  -webkit-text-stroke: 1px #333;
+}
+
+.piece.black {
+  color: #1a1a1a;
+  -webkit-text-stroke: 1px #888;
+}

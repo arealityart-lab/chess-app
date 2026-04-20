@@ -1,0 +1,73 @@
+.game-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 200px;
+  background: #16213e;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.status {
+  font-size: 15px;
+  font-weight: 600;
+  color: #f0d9b5;
+  text-align: center;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f3460;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.move-history {
+  flex: 1;
+  overflow-y: auto;
+  max-height: 360px;
+  font-size: 13px;
+  color: #ccc;
+}
+
+.no-moves {
+  color: #666;
+  text-align: center;
+  padding: 16px 0;
+}
+
+.move-row {
+  display: grid;
+  grid-template-columns: 28px 1fr 1fr;
+  gap: 4px;
+  padding: 3px 4px;
+  border-radius: 4px;
+}
+
+.move-row:nth-child(odd) {
+  background: rgba(255,255,255,0.04);
+}
+
+.move-number {
+  color: #666;
+}
+
+.move {
+  font-family: monospace;
+}
+
+.reset-btn {
+  background: #0f3460;
+  color: #f0d9b5;
+  border: 1px solid #f0d9b5;
+  border-radius: 6px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.15s;
+}
+
+.reset-btn:hover {
+  background: #1a4a80;
+}
